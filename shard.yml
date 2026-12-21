@@ -1,0 +1,10 @@
+name: ara3409
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Herbs Care Coach — plans a gentle care routine for herb pots: sessions, minutes per plant and review time (ARA 3409, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3409:
+    main: src/main.cr
